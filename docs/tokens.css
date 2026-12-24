@@ -1,0 +1,358 @@
+/* ==========================================================================
+   HIS Design Tokens — Material 3 (web)
+   Naming follows Material Web: --md-sys-* (system), --md-ref-* (reference).
+   Light is default; dark applies via prefers-color-scheme OR [data-theme="dark"].
+   Department ("area") roles are HIS-specific extensions: --his-area-*.
+   ========================================================================== */
+
+:root {
+  /* ---------- Reference: typeface ---------- */
+  --md-ref-typeface-brand: "Google Sans", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --md-ref-typeface-plain: Roboto, "Helvetica Neue", Arial, sans-serif;
+  --md-ref-typeface-mono: "Roboto Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+
+  /* ---------- System color: LIGHT ---------- */
+  --md-sys-color-primary: #0b57d0;
+  --md-sys-color-on-primary: #ffffff;
+  --md-sys-color-primary-container: #d3e3fd;
+  --md-sys-color-on-primary-container: #041e49;
+
+  --md-sys-color-secondary: #00639b;
+  --md-sys-color-on-secondary: #ffffff;
+  --md-sys-color-secondary-container: #c2e7ff;
+  --md-sys-color-on-secondary-container: #001d35;
+
+  --md-sys-color-tertiary: #006874;          /* AI-assisted proposals & drafts */
+  --md-sys-color-on-tertiary: #ffffff;
+  --md-sys-color-tertiary-container: #97f0ff;
+  --md-sys-color-on-tertiary-container: #001f24;
+
+  --md-sys-color-error: #b3261e;
+  --md-sys-color-on-error: #ffffff;
+  --md-sys-color-error-container: #f9dedc;
+  --md-sys-color-on-error-container: #410e0b;
+
+  --md-sys-color-background: #ffffff;
+  --md-sys-color-on-background: #1f1f1f;
+  --md-sys-color-surface: #ffffff;
+  --md-sys-color-on-surface: #1f1f1f;
+  --md-sys-color-on-surface-variant: #444746;
+  --md-sys-color-surface-dim: #d3dbe5;
+  --md-sys-color-surface-bright: #ffffff;
+  --md-sys-color-surface-container-lowest: #ffffff;
+  --md-sys-color-surface-container-low: #f8fafd;
+  --md-sys-color-surface-container: #f0f4f9;
+  --md-sys-color-surface-container-high: #e9eef6;
+  --md-sys-color-surface-container-highest: #dde3ea;
+  --md-sys-color-outline: #747775;
+  --md-sys-color-outline-variant: #c4c7c5;
+  --md-sys-color-inverse-surface: #303030;
+  --md-sys-color-inverse-on-surface: #f2f2f2;
+  --md-sys-color-inverse-primary: #a8c7fa;
+  --md-sys-color-scrim: #000000;
+  --md-sys-color-shadow: #000000;
+
+  /* Document links (Google result-link blue). Prose only, never buttons. */
+  --his-color-link: #1a0dab;
+
+  /* ---------- Semantic status (always pair with icon + text) ---------- */
+  --his-color-success: #146c2e;
+  --his-color-on-success: #ffffff;
+  --his-color-success-container: #c4eed0;
+  --his-color-on-success-container: #072711;
+
+  --his-color-warning: #7a5900;
+  --his-color-on-warning: #ffffff;
+  --his-color-warning-container: #ffe08c;
+  --his-color-on-warning-container: #261a00;
+
+  --his-color-info: var(--md-sys-color-primary);
+  --his-color-info-container: var(--md-sys-color-primary-container);
+  --his-color-on-info-container: var(--md-sys-color-on-primary-container);
+
+  /* ---------- Clinical priority (triage / task urgency) ---------- */
+  --his-priority-emergency: #b3261e;
+  --his-priority-emergency-container: #f9dedc;
+  --his-priority-urgent: #974519;
+  --his-priority-urgent-container: #ffdbcb;
+  --his-priority-routine: #146c2e;
+  --his-priority-routine-container: #c4eed0;
+  --his-priority-scheduled: #444746;
+  --his-priority-scheduled-container: #e9eef6;
+
+  /* ---------- Department areas (from the Blueprint, slide 01) ---------- */
+  --his-area-brand: #116453;                       /* HIS identity / shared services */
+  --his-area-access: #086781;                      /* Patient Access & Engagement */
+  --his-area-access-container: #c2e8f5;
+  --his-area-on-access-container: #001f29;
+  --his-area-clinical: #096952;                    /* Clinical Services */
+  --his-area-clinical-container: #bdf0dc;
+  --his-area-on-clinical-container: #002117;
+  --his-area-operations: #594490;                  /* Hospital Operations */
+  --his-area-operations-container: #e7ddff;
+  --his-area-on-operations-container: #1a0b45;
+  --his-area-finance: #974519;                     /* Revenue Cycle & Finance */
+  --his-area-finance-container: #ffdbcb;
+  --his-area-on-finance-container: #350f00;
+  --his-area-data: #24559b;                        /* Health IT, Data & Research */
+  --his-area-data-container: #d6e3ff;
+  --his-area-on-data-container: #001b3e;
+  --his-area-on: #ffffff;                          /* text/icons on solid area color */
+
+  /* ---------- Typescale (px; 1rem = 16px) ---------- */
+  --md-sys-typescale-display-large-size: 3.5625rem;   /* 57 */
+  --md-sys-typescale-display-medium-size: 2.8125rem;  /* 45 */
+  --md-sys-typescale-display-small-size: 2.25rem;     /* 36 */
+  --md-sys-typescale-headline-large-size: 2rem;       /* 32 */
+  --md-sys-typescale-headline-medium-size: 1.75rem;   /* 28 */
+  --md-sys-typescale-headline-small-size: 1.5rem;     /* 24 */
+  --md-sys-typescale-title-large-size: 1.375rem;      /* 22 */
+  --md-sys-typescale-title-medium-size: 1rem;         /* 16 */
+  --md-sys-typescale-title-small-size: 0.875rem;      /* 14 */
+  --md-sys-typescale-body-large-size: 1rem;           /* 16 */
+  --md-sys-typescale-body-medium-size: 0.875rem;      /* 14  ← HIS default */
+  --md-sys-typescale-body-small-size: 0.75rem;        /* 12 */
+  --md-sys-typescale-label-large-size: 0.875rem;      /* 14 */
+  --md-sys-typescale-label-medium-size: 0.75rem;      /* 12 */
+  --md-sys-typescale-label-small-size: 0.6875rem;     /* 11 */
+
+  --md-sys-typescale-weight-regular: 400;
+  --md-sys-typescale-weight-medium: 500;
+  --md-sys-typescale-weight-bold: 700;
+
+  /* ---------- Space (4px grid) ---------- */
+  --his-space-0: 0;
+  --his-space-1: 4px;
+  --his-space-2: 8px;
+  --his-space-3: 12px;
+  --his-space-4: 16px;
+  --his-space-5: 20px;
+  --his-space-6: 24px;
+  --his-space-8: 32px;
+  --his-space-10: 40px;
+  --his-space-12: 48px;
+  --his-space-16: 64px;
+  --his-space-24: 96px;
+
+  /* ---------- Shape ---------- */
+  --md-sys-shape-corner-none: 0;
+  --md-sys-shape-corner-extra-small: 4px;
+  --md-sys-shape-corner-small: 8px;
+  --md-sys-shape-corner-medium: 12px;
+  --md-sys-shape-corner-large: 16px;
+  --md-sys-shape-corner-extra-large: 28px;
+  --md-sys-shape-corner-full: 9999px;
+
+  /* ---------- Elevation (shadow + tonal overlay) ---------- */
+  --md-sys-elevation-level0: none;
+  --md-sys-elevation-level1: 0 1px 2px rgba(0,0,0,.30), 0 1px 3px 1px rgba(0,0,0,.15);
+  --md-sys-elevation-level2: 0 1px 2px rgba(0,0,0,.30), 0 2px 6px 2px rgba(0,0,0,.15);
+  --md-sys-elevation-level3: 0 1px 3px rgba(0,0,0,.30), 0 4px 8px 3px rgba(0,0,0,.15);
+  --md-sys-elevation-level4: 0 2px 3px rgba(0,0,0,.30), 0 6px 10px 4px rgba(0,0,0,.15);
+  --md-sys-elevation-level5: 0 4px 4px rgba(0,0,0,.30), 0 8px 12px 6px rgba(0,0,0,.15);
+
+  /* ---------- State layers (opacity over content color) ---------- */
+  --md-sys-state-hover-opacity: 0.08;
+  --md-sys-state-focus-opacity: 0.10;
+  --md-sys-state-pressed-opacity: 0.10;
+  --md-sys-state-dragged-opacity: 0.16;
+  --md-sys-state-disabled-content-opacity: 0.38;
+  --md-sys-state-disabled-container-opacity: 0.12;
+
+  /* ---------- Focus ---------- */
+  --his-focus-ring-width: 3px;
+  --his-focus-ring-offset: 2px;
+  --his-focus-ring-color: var(--md-sys-color-secondary);
+
+  /* ---------- Motion ---------- */
+  --md-sys-motion-duration-short1: 50ms;
+  --md-sys-motion-duration-short2: 100ms;
+  --md-sys-motion-duration-short3: 150ms;
+  --md-sys-motion-duration-short4: 200ms;
+  --md-sys-motion-duration-medium1: 250ms;
+  --md-sys-motion-duration-medium2: 300ms;
+  --md-sys-motion-duration-medium3: 350ms;
+  --md-sys-motion-duration-medium4: 400ms;
+  --md-sys-motion-duration-long1: 450ms;
+  --md-sys-motion-duration-long2: 500ms;
+  --md-sys-motion-easing-standard: cubic-bezier(0.2, 0, 0, 1);
+  --md-sys-motion-easing-standard-decelerate: cubic-bezier(0, 0, 0, 1);
+  --md-sys-motion-easing-standard-accelerate: cubic-bezier(0.3, 0, 1, 1);
+  --md-sys-motion-easing-emphasized: cubic-bezier(0.2, 0, 0, 1);
+  --md-sys-motion-easing-emphasized-decelerate: cubic-bezier(0.05, 0.7, 0.1, 1);
+  --md-sys-motion-easing-emphasized-accelerate: cubic-bezier(0.3, 0, 0.8, 0.15);
+
+  /* ---------- Layout: Material window size classes ---------- */
+  --his-bp-medium: 600px;
+  --his-bp-expanded: 840px;
+  --his-bp-large: 1200px;
+  --his-bp-extra-large: 1600px;
+  --his-content-max: 1320px;       /* matches Blueprint section width */
+  --his-touch-target: 48px;        /* min hit area; 44px absolute floor */
+}
+
+/* ---------- DARK ---------- */
+:root[data-theme="dark"] { color-scheme: dark; }
+:root[data-theme="light"] { color-scheme: light; }
+
+/* Plain CSS has no mixins, so the dark values appear twice:
+   once for the OS preference, once for the manual [data-theme="dark"] toggle.
+   tokens.json is generated from this file (see README); keep both blocks in sync. */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --md-sys-color-primary: #a8c7fa;
+    --md-sys-color-on-primary: #062e6f;
+    --md-sys-color-primary-container: #0842a0;
+    --md-sys-color-on-primary-container: #d3e3fd;
+    --md-sys-color-secondary: #7fcfff;
+    --md-sys-color-on-secondary: #003355;
+    --md-sys-color-secondary-container: #004a77;
+    --md-sys-color-on-secondary-container: #c2e7ff;
+    --md-sys-color-tertiary: #4fd8eb;
+    --md-sys-color-on-tertiary: #00363d;
+    --md-sys-color-tertiary-container: #004f58;
+    --md-sys-color-on-tertiary-container: #97f0ff;
+    --md-sys-color-error: #f2b8b5;
+    --md-sys-color-on-error: #601410;
+    --md-sys-color-error-container: #8c1d18;
+    --md-sys-color-on-error-container: #f9dedc;
+    --md-sys-color-background: #131314;
+    --md-sys-color-on-background: #e3e3e3;
+    --md-sys-color-surface: #131314;
+    --md-sys-color-on-surface: #e3e3e3;
+    --md-sys-color-on-surface-variant: #c4c7c5;
+    --md-sys-color-surface-dim: #131314;
+    --md-sys-color-surface-bright: #37393b;
+    --md-sys-color-surface-container-lowest: #0e0e0e;
+    --md-sys-color-surface-container-low: #1b1b1b;
+    --md-sys-color-surface-container: #1e1f20;
+    --md-sys-color-surface-container-high: #282a2c;
+    --md-sys-color-surface-container-highest: #333537;
+    --md-sys-color-outline: #8e918f;
+    --md-sys-color-outline-variant: #444746;
+    --md-sys-color-inverse-surface: #e3e3e3;
+    --md-sys-color-inverse-on-surface: #303030;
+    --md-sys-color-inverse-primary: #0b57d0;
+    --his-color-link: #8ab4f8;
+    --his-color-success: #6dd58c;
+    --his-color-on-success: #003913;
+    --his-color-success-container: #0f5223;
+    --his-color-on-success-container: #c4eed0;
+    --his-color-warning: #f5c453;
+    --his-color-on-warning: #3f2e00;
+    --his-color-warning-container: #5b4300;
+    --his-color-on-warning-container: #ffe08c;
+    --his-priority-emergency: #f2b8b5;
+    --his-priority-emergency-container: #8c1d18;
+    --his-priority-urgent: #ffb692;
+    --his-priority-urgent-container: #763000;
+    --his-priority-routine: #6dd58c;
+    --his-priority-routine-container: #0f5223;
+    --his-priority-scheduled: #c4c7c5;
+    --his-priority-scheduled-container: #333537;
+    --his-area-brand: #82d8bd;
+    --his-area-access: #86d2ec;       --his-area-access-container: #004d62;   --his-area-on-access-container: #c2e8f5;
+    --his-area-clinical: #82d8bd;     --his-area-clinical-container: #00513e; --his-area-on-clinical-container: #bdf0dc;
+    --his-area-operations: #cebdff;   --his-area-operations-container: #413077; --his-area-on-operations-container: #e7ddff;
+    --his-area-finance: #ffb692;      --his-area-finance-container: #763000;  --his-area-on-finance-container: #ffdbcb;
+    --his-area-data: #aac7ff;         --his-area-data-container: #0a3c7e;     --his-area-on-data-container: #d6e3ff;
+    --his-area-on: #1f1f1f;
+    --md-sys-elevation-level1: 0 1px 2px rgba(0,0,0,.6), 0 1px 3px 1px rgba(0,0,0,.4);
+  }
+}
+
+:root[data-theme="dark"] {
+  --md-sys-color-primary: #a8c7fa;
+  --md-sys-color-on-primary: #062e6f;
+  --md-sys-color-primary-container: #0842a0;
+  --md-sys-color-on-primary-container: #d3e3fd;
+  --md-sys-color-secondary: #7fcfff;
+  --md-sys-color-on-secondary: #003355;
+  --md-sys-color-secondary-container: #004a77;
+  --md-sys-color-on-secondary-container: #c2e7ff;
+  --md-sys-color-tertiary: #4fd8eb;
+  --md-sys-color-on-tertiary: #00363d;
+  --md-sys-color-tertiary-container: #004f58;
+  --md-sys-color-on-tertiary-container: #97f0ff;
+  --md-sys-color-error: #f2b8b5;
+  --md-sys-color-on-error: #601410;
+  --md-sys-color-error-container: #8c1d18;
+  --md-sys-color-on-error-container: #f9dedc;
+  --md-sys-color-background: #131314;
+  --md-sys-color-on-background: #e3e3e3;
+  --md-sys-color-surface: #131314;
+  --md-sys-color-on-surface: #e3e3e3;
+  --md-sys-color-on-surface-variant: #c4c7c5;
+  --md-sys-color-surface-dim: #131314;
+  --md-sys-color-surface-bright: #37393b;
+  --md-sys-color-surface-container-lowest: #0e0e0e;
+  --md-sys-color-surface-container-low: #1b1b1b;
+  --md-sys-color-surface-container: #1e1f20;
+  --md-sys-color-surface-container-high: #282a2c;
+  --md-sys-color-surface-container-highest: #333537;
+  --md-sys-color-outline: #8e918f;
+  --md-sys-color-outline-variant: #444746;
+  --md-sys-color-inverse-surface: #e3e3e3;
+  --md-sys-color-inverse-on-surface: #303030;
+  --md-sys-color-inverse-primary: #0b57d0;
+  --his-color-link: #8ab4f8;
+  --his-color-success: #6dd58c;
+  --his-color-on-success: #003913;
+  --his-color-success-container: #0f5223;
+  --his-color-on-success-container: #c4eed0;
+  --his-color-warning: #f5c453;
+  --his-color-on-warning: #3f2e00;
+  --his-color-warning-container: #5b4300;
+  --his-color-on-warning-container: #ffe08c;
+  --his-priority-emergency: #f2b8b5;
+  --his-priority-emergency-container: #8c1d18;
+  --his-priority-urgent: #ffb692;
+  --his-priority-urgent-container: #763000;
+  --his-priority-routine: #6dd58c;
+  --his-priority-routine-container: #0f5223;
+  --his-priority-scheduled: #c4c7c5;
+  --his-priority-scheduled-container: #333537;
+  --his-area-brand: #82d8bd;
+  --his-area-access: #86d2ec;       --his-area-access-container: #004d62;   --his-area-on-access-container: #c2e8f5;
+  --his-area-clinical: #82d8bd;     --his-area-clinical-container: #00513e; --his-area-on-clinical-container: #bdf0dc;
+  --his-area-operations: #cebdff;   --his-area-operations-container: #413077; --his-area-on-operations-container: #e7ddff;
+  --his-area-finance: #ffb692;      --his-area-finance-container: #763000;  --his-area-on-finance-container: #ffdbcb;
+  --his-area-data: #aac7ff;         --his-area-data-container: #0a3c7e;     --his-area-on-data-container: #d6e3ff;
+  --his-area-on: #1f1f1f;
+  --md-sys-elevation-level1: 0 1px 2px rgba(0,0,0,.6), 0 1px 3px 1px rgba(0,0,0,.4);
+}
+
+/* ---------- Reduced motion ---------- */
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --md-sys-motion-duration-short1: 0ms;
+    --md-sys-motion-duration-short2: 0ms;
+    --md-sys-motion-duration-short3: 0ms;
+    --md-sys-motion-duration-short4: 0ms;
+    --md-sys-motion-duration-medium1: 0ms;
+    --md-sys-motion-duration-medium2: 0ms;
+    --md-sys-motion-duration-medium3: 0ms;
+    --md-sys-motion-duration-medium4: 0ms;
+    --md-sys-motion-duration-long1: 0ms;
+    --md-sys-motion-duration-long2: 0ms;
+  }
+}
+
+/* ---------- Typescale utility classes (also what Material Web ships) ---------- */
+.md-display-large  { font: var(--md-sys-typescale-weight-regular) var(--md-sys-typescale-display-large-size)/1.12 var(--md-ref-typeface-brand); letter-spacing: -0.25px; }
+.md-display-medium { font: var(--md-sys-typescale-weight-regular) var(--md-sys-typescale-display-medium-size)/1.16 var(--md-ref-typeface-brand); }
+.md-display-small  { font: var(--md-sys-typescale-weight-regular) var(--md-sys-typescale-display-small-size)/1.22 var(--md-ref-typeface-brand); }
+.md-headline-large { font: var(--md-sys-typescale-weight-regular) var(--md-sys-typescale-headline-large-size)/1.25 var(--md-ref-typeface-brand); }
+.md-headline-medium{ font: var(--md-sys-typescale-weight-regular) var(--md-sys-typescale-headline-medium-size)/1.29 var(--md-ref-typeface-brand); }
+.md-headline-small { font: var(--md-sys-typescale-weight-regular) var(--md-sys-typescale-headline-small-size)/1.33 var(--md-ref-typeface-brand); }
+.md-title-large    { font: var(--md-sys-typescale-weight-regular) var(--md-sys-typescale-title-large-size)/1.27 var(--md-ref-typeface-brand); }
+.md-title-medium   { font: var(--md-sys-typescale-weight-medium)  var(--md-sys-typescale-title-medium-size)/1.5 var(--md-ref-typeface-plain); letter-spacing: .15px; }
+.md-title-small    { font: var(--md-sys-typescale-weight-medium)  var(--md-sys-typescale-title-small-size)/1.43 var(--md-ref-typeface-plain); letter-spacing: .1px; }
+.md-body-large     { font: var(--md-sys-typescale-weight-regular) var(--md-sys-typescale-body-large-size)/1.5 var(--md-ref-typeface-plain); letter-spacing: .5px; }
+.md-body-medium    { font: var(--md-sys-typescale-weight-regular) var(--md-sys-typescale-body-medium-size)/1.43 var(--md-ref-typeface-plain); letter-spacing: .25px; }
+.md-body-small     { font: var(--md-sys-typescale-weight-regular) var(--md-sys-typescale-body-small-size)/1.33 var(--md-ref-typeface-plain); letter-spacing: .4px; }
+.md-label-large    { font: var(--md-sys-typescale-weight-medium)  var(--md-sys-typescale-label-large-size)/1.43 var(--md-ref-typeface-plain); letter-spacing: .1px; }
+.md-label-medium   { font: var(--md-sys-typescale-weight-medium)  var(--md-sys-typescale-label-medium-size)/1.33 var(--md-ref-typeface-plain); letter-spacing: .5px; }
+.md-label-small    { font: var(--md-sys-typescale-weight-medium)  var(--md-sys-typescale-label-small-size)/1.45 var(--md-ref-typeface-plain); letter-spacing: .5px; }
+.his-mono          { font-family: var(--md-ref-typeface-mono); font-variant-numeric: tabular-nums; }

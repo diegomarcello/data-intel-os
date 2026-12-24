@@ -1,0 +1,12 @@
+{
+  "name": "ddi-os-quality",
+  "description": "Evaluations, red team, model cards and system cards.",
+  "version": "0.1.0-beta.1",
+  "author": {
+    "name": "diegomarcello",
+    "url": "https://github.com/diegomarcello"
+  },
+  "dependencies": [
+    "ddi-os-core"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "ddi-os-mlflow",
+  "description": "Connector: MLflow experiments, runs and models.",
+  "version": "0.1.0-beta.1",
+  "author": {
+    "name": "diegomarcello",
+    "url": "https://github.com/diegomarcello"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "ddi-os-langfuse": {
+      "type": "http",
+      "url": "${DDI_OS_LANGFUSE_HOST}/api/public/mcp",
+      "headers": {
+        "Authorization": "Basic ${DDI_OS_LANGFUSE_AUTH}"
+      }
+    }
+  }
+}

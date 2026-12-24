@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "ddi-os-postgres": {
+      "command": "uvx",
+      "args": [
+        "postgres-mcp==0.3.0",
+        "--access-mode=restricted"
+      ],
+      "env": {
+        "DATABASE_URI": "${DDI_OS_POSTGRES_URI}"
+      }
+    }
+  }
+}

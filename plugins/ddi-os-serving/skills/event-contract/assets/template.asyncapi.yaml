@@ -1,0 +1,37 @@
+asyncapi: 3.0.0
+info:
+  title: Module Events
+  version: 0.1.0
+  description: TBD
+defaultContentType: application/json
+channels:
+  itemCreated:
+    address: app.module.item-created.v1
+    messages:
+      itemCreated: {$ref: '#/components/messages/ItemCreated'}
+operations:
+  publishItemCreated:
+    action: send
+    channel: {$ref: '#/channels/itemCreated'}
+    messages:
+      - {$ref: '#/channels/itemCreated/messages/itemCreated'}
+components:
+  messages:
+    ItemCreated:
+      name: ItemCreated
+      payload:
+        type: object
+        required: [eventId, eventType, occurredAt, tenantId, actorId, data]
+        properties:
+          eventId: {type: string, format: uuid}
+          eventType: {type: string, const: item.created}
+          occurredAt: {type: string, format: date-time}
+          tenantId: {type: string}
+          actorId: {type: string}
+          traceId: {type: string}
+          data:
+            type: object
+            required: [itemId, version]
+            properties:
+              itemId: {type: string, format: uuid}
+              version: {type: integer}

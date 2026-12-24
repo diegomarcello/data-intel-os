@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "ddi-os-qdrant": {
+      "command": "uvx",
+      "args": [
+        "mcp-server-qdrant==0.9.0"
+      ],
+      "env": {
+        "QDRANT_URL": "${DDI_OS_QDRANT_URL}",
+        "QDRANT_API_KEY": "${DDI_OS_QDRANT_API_KEY:-}",
+        "COLLECTION_NAME": "${DDI_OS_QDRANT_COLLECTION}",
+        "QDRANT_READ_ONLY": "true"
+      }
+    }
+  }
+}

@@ -1,0 +1,58 @@
+# Open Data Contract Standard (ODCS)
+apiVersion: v3.0.2
+kind: DataContract
+id: 00000000-0000-0000-0000-000000000000
+name: domain-table
+version: 0.1.0
+status: draft
+domain: domain
+description:
+  purpose: TBD
+  usage: TBD
+  limitations: TBD # forbidden uses and legal basis
+schema:
+  - name: table
+    logicalType: object
+    physicalType: table
+    description: What one row is.
+    properties:
+      - name: id
+        logicalType: string
+        physicalType: uuid
+        primaryKey: true
+        required: true
+        unique: true
+        classification: internal # public | internal | personal | restricted
+      - name: tenant_id
+        logicalType: string
+        physicalType: uuid
+        required: true
+        classification: internal
+        description: Every query filters on it. Remove if single-tenant.
+      - name: value
+        logicalType: number
+        physicalType: numeric
+        classification: restricted
+        quality:
+          - type: text
+            description: At most 1% null values. Assumption.
+      - name: updated_at
+        logicalType: date
+        physicalType: timestamptz
+        required: true
+        classification: internal
+team:
+  - username: owner@example.com
+    role: owner
+slaProperties:
+  - property: latency
+    value: 1
+    unit: h
+    element: table.updated_at
+  - property: retention
+    value: 1
+    unit: y
+    element: table.updated_at
+customProperties:
+  - property: breakingChangeNoticeDays
+    value: 30

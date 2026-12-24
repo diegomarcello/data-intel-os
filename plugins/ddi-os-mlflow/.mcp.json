@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "ddi-os-mlflow": {
+      "command": "uvx",
+      "args": [
+        "--from",
+        "mlflow[mcp]==3.19.0",
+        "mlflow",
+        "mcp",
+        "run"
+      ],
+      "env": {
+        "MLFLOW_TRACKING_URI": "${DDI_OS_MLFLOW_URI}",
+        "MLFLOW_MCP_TOOLS": "ml"
+      }
+    }
+  }
+}
