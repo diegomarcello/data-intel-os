@@ -1,0 +1,14 @@
+{
+  "name": "ddi-os-quality",
+  "description": "Evaluations, red team, model cards and system cards.",
+  "version": "0.1.0-beta.2",
+  "author": {
+    "name": "diegomarcello",
+    "url": "https://github.com/diegomarcello"
+  },
+  "dependencies": [
+    "ddi-os-core"
+  ],
+  "homepage": "https://github.com/diegomarcello/data-intel-os/tree/main/quality",
+  "repository": "https://github.com/diegomarcello/data-intel-os"
+}

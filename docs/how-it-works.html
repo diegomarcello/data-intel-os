@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How it works · data-intel-os</title>
+<meta name="description" content="Claude Code plugins for machine learning and intelligent solutions.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Roboto+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="assets/tokens.css">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body class="md-body-medium">
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar"><a class="brand md-title-large" href="index.html"><span class="logo" aria-hidden="true">d</span>data-intel-os</a>
+<nav aria-label="Documentation"><a href="index.html">Overview</a><a href="how-it-works.html" aria-current="page">How it works</a><a href="getting-started.html">Getting started</a><a href="daily-use.html">Daily use</a><a href="workflows.html">Workflows</a><a href="plugins.html">Plugins</a><a href="connectors.html">Connectors</a><a href="governance.html">Governance</a></nav>
+<button type="button" class="btn outlined" id="theme">Toggle theme</button></header>
+<main id="main" tabindex="-1">
+<h1>How it works</h1>
+<ol><li><strong>Kickoff.</strong> An agent reads your repository and writes <code>claude-docs/</code>. What it cannot prove stays <code>TBD</code>.</li><li><strong>You confirm.</strong> Until then, a hook blocks the other <code>ddi-os</code> agents.</li><li><strong>Agents work.</strong> Each plugin routes the request to a skill with a template.</li></ol>
+<p class="note"><strong>Human approval.</strong> Agents prepare the work. A person approves releases, deployments and anything sent outside.</p>
+<h2>Project documents</h2>
+<div class="table" tabindex="0"><table><thead><tr><th scope="col">File</th><th scope="col">Content</th></tr></thead><tbody><tr><td><code>claude-docs/PROJECT.md</code></td><td>Problem, users, scope, success metrics</td></tr><tr><td><code>claude-docs/ARCHITECTURE.md</code></td><td>Stack, components, commands</td></tr><tr><td><code>claude-docs/DATA.md</code></td><td>Sources, sensitivity, access</td></tr><tr><td><code>claude-docs/GUARDRAILS.md</code></td><td>What needs a person</td></tr><tr><td><code>claude-docs/DECISIONS.md</code></td><td>Decisions and reasons</td></tr><tr><td><code>claude-docs/STATUS.md</code></td><td>State and next steps</td></tr></tbody></table></div>
+<h2>Parts</h2>
+<div class="table" tabindex="0"><table><thead><tr><th scope="col">Part</th><th scope="col">What it does</th></tr></thead><tbody><tr><td>Command</td><td>A short way to start one skill</td></tr><tr><td>Skill</td><td>Steps and a template for one task</td></tr><tr><td>Agent</td><td>A sub-agent that uses a set of skills</td></tr><tr><td>Connector</td><td>Access to an external service</td></tr></tbody></table></div>
+<nav class="pager" aria-label="Pages"><a class="btn outlined" href="index.html">Previous: Overview</a><a class="btn outlined" href="getting-started.html">Next: Getting started</a></nav>
+</main>
+<footer><a href="https://github.com/diegomarcello/data-intel-os">data-intel-os on GitHub</a></footer>
+<script src="assets/site.js"></script>
+</body>
+</html>

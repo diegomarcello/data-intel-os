@@ -1,0 +1,11 @@
+{
+  "name": "ddi-os-postgres",
+  "description": "Connector: Read-only PostgreSQL access.",
+  "version": "0.1.0-beta.2",
+  "author": {
+    "name": "diegomarcello",
+    "url": "https://github.com/diegomarcello"
+  },
+  "homepage": "https://github.com/diegomarcello/data-intel-os/tree/main/connectors/postgres",
+  "repository": "https://github.com/diegomarcello/data-intel-os"
+}

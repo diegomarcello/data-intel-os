@@ -1,0 +1,14 @@
+{
+  "name": "ddi-os-modeling",
+  "description": "Rules, machine learning and deep learning experiments.",
+  "version": "0.1.0-beta.2",
+  "author": {
+    "name": "diegomarcello",
+    "url": "https://github.com/diegomarcello"
+  },
+  "dependencies": [
+    "ddi-os-core"
+  ],
+  "homepage": "https://github.com/diegomarcello/data-intel-os/tree/main/modeling",
+  "repository": "https://github.com/diegomarcello/data-intel-os"
+}

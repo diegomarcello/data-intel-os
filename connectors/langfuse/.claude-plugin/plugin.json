@@ -1,0 +1,11 @@
+{
+  "name": "ddi-os-langfuse",
+  "description": "Connector: Langfuse traces, prompts and scores.",
+  "version": "0.1.0-beta.2",
+  "author": {
+    "name": "diegomarcello",
+    "url": "https://github.com/diegomarcello"
+  },
+  "homepage": "https://github.com/diegomarcello/data-intel-os/tree/main/connectors/langfuse",
+  "repository": "https://github.com/diegomarcello/data-intel-os"
+}

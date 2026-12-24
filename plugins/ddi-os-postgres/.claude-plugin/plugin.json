@@ -1,9 +1,0 @@
-{
-  "name": "ddi-os-postgres",
-  "description": "Connector: Read-only PostgreSQL access.",
-  "version": "0.1.0-beta.1",
-  "author": {
-    "name": "diegomarcello",
-    "url": "https://github.com/diegomarcello"
-  }
-}

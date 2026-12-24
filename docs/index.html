@@ -3,62 +3,26 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>data-intel-os · Claude Code plugins for ML and intelligent solutions</title>
-<meta name="description" content="Agents, skills and connectors for daily machine learning and intelligent-solution engineering in Claude Code.">
+<title>Overview · data-intel-os</title>
+<meta name="description" content="Claude Code plugins for machine learning and intelligent solutions.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Roboto+Mono:wght@400;500&display=swap">
-<link rel="stylesheet" href="tokens.css">
-<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="assets/tokens.css">
+<link rel="stylesheet" href="assets/style.css">
 </head>
 <body class="md-body-medium">
 <a class="skip" href="#main">Skip to content</a>
-<header class="bar"><a class="brand md-title-large" href="#main"><span class="logo" aria-hidden="true">d</span>data-intel-os</a>
-<nav aria-label="Sections"><a href="#start">Get started</a><a href="#how">How it works</a><a href="#plugins">Plugins</a><a href="#connectors">Connectors</a><a href="#license">License</a></nav>
+<header class="bar"><a class="brand md-title-large" href="index.html"><span class="logo" aria-hidden="true">d</span>data-intel-os</a>
+<nav aria-label="Documentation"><a href="index.html" aria-current="page">Overview</a><a href="how-it-works.html">How it works</a><a href="getting-started.html">Getting started</a><a href="daily-use.html">Daily use</a><a href="workflows.html">Workflows</a><a href="plugins.html">Plugins</a><a href="connectors.html">Connectors</a><a href="governance.html">Governance</a></nav>
 <button type="button" class="btn outlined" id="theme">Toggle theme</button></header>
 <main id="main" tabindex="-1">
-<section class="hero"><p><strong>Beta 0.1.0-beta.1</strong></p><h1 class="md-display-small">Daily machine learning engineering, as Claude Code plugins</h1>
-<p class="md-body-large">Agents, skills and connectors for intelligent solutions, with or without ML. Every project starts with shared documents that a person confirms.</p>
-<p><a class="btn filled" href="#start">Get started</a> <a class="btn text" href="#plugins">See the plugins</a></p>
-<ul class="stats"><li><b>8</b> plugins</li><li><b>17</b> agents</li><li><b>41</b> skills</li><li><b>4</b> connectors</li></ul></section>
-<section id="start"><h2 class="md-headline-small">Get started</h2>
-<p class="lead">Install <code>ddi-os-core</code> first, then only the plugins you need. The gate hook needs <code>python3</code>.</p>
-<div class="code"><pre tabindex="0" aria-label="Install commands"><code>/plugin marketplace add diegomarcello/data-intel-os
-/plugin install ddi-os-core@data-intel-os
-/plugin install ddi-os-quality@data-intel-os</code></pre><button type="button" class="btn tonal copy">Copy</button></div>
-<p class="lead">Then, inside your project:</p>
-<div class="code"><pre tabindex="0" aria-label="Kickoff command"><code>/ddi-os-core:ddi-os-kickoff &lt;describe the project&gt;</code></pre><button type="button" class="btn tonal copy">Copy</button></div></section>
-<section id="how"><h2 class="md-headline-small">How it works</h2>
-<ol class="steps"><li class="card"><h3 class="md-title-medium">1. Kickoff</h3><p>An agent reads your repository and writes <code>claude-docs/</code>. What it cannot prove stays <code>TBD</code>.</p></li>
-<li class="card"><h3 class="md-title-medium">2. You confirm</h3><p>You answer the open questions. Until then, a hook blocks the other <code>ddi-os</code> agents.</p></li>
-<li class="card"><h3 class="md-title-medium">3. Agents work</h3><p>Each plugin routes the request to a skill with a template.</p></li></ol>
-<p class="note"><strong>Human approval.</strong> Agents prepare the work. A person approves releases, deployments and anything sent outside.</p></section>
-<section id="plugins"><h2 class="md-headline-small">Plugins</h2><div class="grid"><article class="card" id="ddi-os-core"><h3 class="md-title-medium his-mono">ddi-os-core</h3><p>Project kickoff, project documents and routing. Install first.</p>
-<ul class="chips" aria-label="Skills"><li>project-kickoff</li><li>router-core</li></ul>
-<details><summary>1 agent</summary><dl><dt class='his-mono'>ddi-os-kickoff</dt><dd>Creates the claude-docs folder with the project documents. Run it before any other ddi-os agent, on a new or existing project.</dd></dl></details></article><article class="card" id="ddi-os-discovery"><h3 class="md-title-medium his-mono">ddi-os-discovery</h3><p>Problem framing, requirements, user flows and architecture decisions.</p>
-<ul class="chips" aria-label="Skills"><li>adr</li><li>c4-diagrams</li><li>prd</li><li>rfc</li><li>router-discovery</li><li>tdd</li><li>user-flow</li></ul>
-<details><summary>2 agents</summary><dl><dt class='his-mono'>ddi-os-architect</dt><dd>Use for technical design: RFC, ADR, C4 diagrams and design documents.</dd><dt class='his-mono'>ddi-os-problem-framer</dt><dd>Use to turn an idea or request into a PRD and user flow before any technical design.</dd></dl></details></article><article class="card" id="ddi-os-data"><h3 class="md-title-medium his-mono">ddi-os-data</h3><p>Data contracts, pipelines, data quality and privacy.</p>
-<ul class="chips" aria-label="Skills"><li>anonymization</li><li>data-contract</li><li>data-quality</li><li>pipeline-design</li><li>router-data</li></ul>
-<details><summary>2 agents</summary><dl><dt class='his-mono'>ddi-os-data-engineer</dt><dd>Use to design data contracts and build data pipelines.</dd><dt class='his-mono'>ddi-os-data-quality</dt><dd>Use to check dataset quality and plan anonymization.</dd></dl></details></article><article class="card" id="ddi-os-modeling"><h3 class="md-title-medium his-mono">ddi-os-modeling</h3><p>Rules, machine learning and deep learning experiments.</p>
-<ul class="chips" aria-label="Skills"><li>approach-selection</li><li>experiment-design</li><li>router-modeling</li><li>rules-engine</li></ul>
-<details><summary>2 agents</summary><dl><dt class='his-mono'>ddi-os-experiment-analyst</dt><dd>Use to compare experiment runs, analyze errors and recommend a champion model.</dd><dt class='his-mono'>ddi-os-model-trainer</dt><dd>Use to choose an approach and build rules, ML or deep learning solutions.</dd></dl></details></article><article class="card" id="ddi-os-genai"><h3 class="md-title-medium his-mono">ddi-os-genai</h3><p>LLM, RAG, agents, tools and guardrails.</p>
-<ul class="chips" aria-label="Skills"><li>agent-limits</li><li>guardrails</li><li>hitl-matrix</li><li>prompt-design</li><li>rag-spec</li><li>router-genai</li><li>tool-registry</li></ul>
-<details><summary>3 agents</summary><dl><dt class='his-mono'>ddi-os-agent-designer</dt><dd>Use to design agents: tools, human approval, limits and guardrails.</dd><dt class='his-mono'>ddi-os-prompt-engineer</dt><dd>Use to write and test prompts and set model parameters.</dd><dt class='his-mono'>ddi-os-rag-engineer</dt><dd>Use to design and build retrieval augmented generation.</dd></dl></details></article><article class="card" id="ddi-os-quality"><h3 class="md-title-medium his-mono">ddi-os-quality</h3><p>Evaluations, red team, model cards and system cards.</p>
-<ul class="chips" aria-label="Skills"><li>eval-spec</li><li>model-card</li><li>red-team</li><li>router-quality</li><li>system-card</li></ul>
-<details><summary>2 agents</summary><dl><dt class='his-mono'>ddi-os-eval-engineer</dt><dd>Use to design and run evaluations of a model, rules engine, LLM, RAG or agent, and to document the results.</dd><dt class='his-mono'>ddi-os-red-teamer</dt><dd>Use to attack-test an LLM, RAG, agent or other intelligent system in a test environment and report the findings.</dd></dl></details></article><article class="card" id="ddi-os-serving"><h3 class="md-title-medium his-mono">ddi-os-serving</h3><p>APIs, events, inference and delivery.</p>
-<ul class="chips" aria-label="Skills"><li>api-contract</li><li>event-contract</li><li>inference-service</li><li>router-serving</li><li>scaffold-project</li></ul>
-<details><summary>2 agents</summary><dl><dt class='his-mono'>ddi-os-api-builder</dt><dd>Use to design API and event contracts and build services from them.</dd><dt class='his-mono'>ddi-os-inference-engineer</dt><dd>Use to serve and optimize model inference and plan safe releases.</dd></dl></details></article><article class="card" id="ddi-os-operations"><h3 class="md-title-medium his-mono">ddi-os-operations</h3><p>SLOs, runbooks, drift, fallback and threat models.</p>
-<ul class="chips" aria-label="Skills"><li>drift-monitoring</li><li>fallback</li><li>router-operations</li><li>runbook</li><li>slo</li><li>threat-model</li></ul>
-<details><summary>3 agents</summary><dl><dt class='his-mono'>ddi-os-drift-monitor</dt><dd>Use to plan and check drift monitoring, fallback and kill switch.</dd><dt class='his-mono'>ddi-os-reliability-engineer</dt><dd>Use to set SLOs, write runbooks and help with incidents.</dd><dt class='his-mono'>ddi-os-security-reviewer</dt><dd>Use to threat model a system and review its controls.</dd></dl></details></article></div></section>
-<section id="connectors"><h2 class="md-headline-small">Connectors</h2>
-<p class="lead">Each connector is a separate plugin. They have not yet been tested against a live service.</p>
-<div class="table" tabindex="0" role="region" aria-label="Connectors table"><table><thead><tr><th scope="col">Connector</th><th scope="col">Access</th><th scope="col">Setup and safety</th></tr></thead><tbody><tr><th scope="row" class="his-mono">ddi-os-langfuse</th><td>Langfuse traces, prompts and scores.</td><td>Set <code>DDI_OS_LANGFUSE_HOST</code> and <code>DDI_OS_LANGFUSE_AUTH</code> (base64 of <code>public_key:secret_key</code>). This server has write tools. Keep the permission prompt on for them.</td></tr><tr><th scope="row" class="his-mono">ddi-os-mlflow</th><td>MLflow experiments, runs and models.</td><td>Set <code>DDI_OS_MLFLOW_URI</code>. This server has write tools. Keep the permission prompt on for them. MLflow marks its MCP server as experimental.</td></tr><tr><th scope="row" class="his-mono">ddi-os-postgres</th><td>Read-only PostgreSQL access.</td><td>Set <code>DDI_OS_POSTGRES_URI</code>. Use a database role that only has <code>SELECT</code>. The restricted mode of the server is not a security boundary.</td></tr><tr><th scope="row" class="his-mono">ddi-os-qdrant</th><td>Read-only Qdrant search.</td><td>Set <code>DDI_OS_QDRANT_URL</code>, <code>DDI_OS_QDRANT_COLLECTION</code> and, if needed, <code>DDI_OS_QDRANT_API_KEY</code> (use a read-only key).</td></tr></tbody></table></div></section>
-<section id="license"><h2 class="md-headline-small">License and contributing</h2>
-<p>Apache 2.0 with the <a href="https://commonsclause.com/">Commons Clause</a>.</p>
-<div class="table" tabindex="0" role="region" aria-label="License summary"><table><thead><tr><th scope="col">You can</th><th scope="col">You cannot</th></tr></thead><tbody>
-<tr><td>Use it inside a company</td><td>Sell it</td></tr><tr><td>Change and share it, keeping the notices</td><td>Charge for a hosted, consulting or support service whose value comes mainly from it</td></tr><tr><td>Contribute improvements</td><td>Remove the license notice</td></tr></tbody></table></div>
-<p class="lead">This is source-available software, not OSI open source. This summary does not replace the license file.</p></section>
+<h1>Daily machine learning engineering, as Claude Code plugins</h1>
+<p>Agents, skills and connectors for intelligent solutions, with or without ML. Every project starts with shared documents that a person confirms.</p>
+<p class="note"><strong>Beta.</strong> Not yet tried on real projects.</p>
+<ul><li><a href="getting-started.html">Get started</a></li><li><a href="how-it-works.html">How it works</a></li><li><a href="workflows.html">Workflows</a></li></ul>
+<nav class="pager" aria-label="Pages"><a class="btn outlined" href="how-it-works.html">Next: How it works</a></nav>
 </main>
 <footer><a href="https://github.com/diegomarcello/data-intel-os">data-intel-os on GitHub</a></footer>
-<script src="site.js"></script>
+<script src="assets/site.js"></script>
 </body>
 </html>

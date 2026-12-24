@@ -1,0 +1,14 @@
+{
+  "name": "ddi-os-data",
+  "description": "Data contracts, pipelines, data quality and privacy.",
+  "version": "0.1.0-beta.2",
+  "author": {
+    "name": "diegomarcello",
+    "url": "https://github.com/diegomarcello"
+  },
+  "dependencies": [
+    "ddi-os-core"
+  ],
+  "homepage": "https://github.com/diegomarcello/data-intel-os/tree/main/data",
+  "repository": "https://github.com/diegomarcello/data-intel-os"
+}

@@ -5,7 +5,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-HOOK = Path(__file__).parents[1] / "plugins/ddi-os-core/hooks/require_kickoff.py"
+HOOK = Path(__file__).parents[1] / "core/hooks/require_kickoff.py"
 
 
 def run(agent: str, cwd: str) -> int:

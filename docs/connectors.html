@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Connectors · data-intel-os</title>
+<meta name="description" content="Claude Code plugins for machine learning and intelligent solutions.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Roboto+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="assets/tokens.css">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body class="md-body-medium">
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar"><a class="brand md-title-large" href="index.html"><span class="logo" aria-hidden="true">d</span>data-intel-os</a>
+<nav aria-label="Documentation"><a href="index.html">Overview</a><a href="how-it-works.html">How it works</a><a href="getting-started.html">Getting started</a><a href="daily-use.html">Daily use</a><a href="workflows.html">Workflows</a><a href="plugins.html">Plugins</a><a href="connectors.html" aria-current="page">Connectors</a><a href="governance.html">Governance</a></nav>
+<button type="button" class="btn outlined" id="theme">Toggle theme</button></header>
+<main id="main" tabindex="-1">
+<h1>Connectors</h1>
+<p>Each connector is a separate plugin. <strong>None was tested against a live service.</strong></p>
+<h2>ddi-os-postgres</h2>
+<p>Read-only PostgreSQL access.</p>
+<p>Set <code>DDI_OS_POSTGRES_URI</code>. Use a database role that only has <code>SELECT</code>. The restricted mode of the server is not a security boundary.</p>
+<p>Never write these values in the repository.</p>
+<h2>ddi-os-mlflow</h2>
+<p>MLflow experiments, runs and models.</p>
+<p>Set <code>DDI_OS_MLFLOW_URI</code>. This server has write tools. Keep the permission prompt on for them. MLflow marks its MCP server as experimental.</p>
+<p>Never write these values in the repository.</p>
+<h2>ddi-os-qdrant</h2>
+<p>Read-only Qdrant search.</p>
+<p>Set <code>DDI_OS_QDRANT_URL</code>, <code>DDI_OS_QDRANT_COLLECTION</code> and, if needed, <code>DDI_OS_QDRANT_API_KEY</code> (use a read-only key).</p>
+<p>Never write these values in the repository.</p>
+<h2>ddi-os-langfuse</h2>
+<p>Langfuse traces, prompts and scores.</p>
+<p>Set <code>DDI_OS_LANGFUSE_HOST</code> and <code>DDI_OS_LANGFUSE_AUTH</code> (base64 of <code>public_key:secret_key</code>). This server has write tools. Keep the permission prompt on for them.</p>
+<p>Never write these values in the repository.</p>
+<nav class="pager" aria-label="Pages"><a class="btn outlined" href="plugins.html">Previous: Plugins</a><a class="btn outlined" href="governance.html">Next: Governance</a></nav>
+</main>
+<footer><a href="https://github.com/diegomarcello/data-intel-os">data-intel-os on GitHub</a></footer>
+<script src="assets/site.js"></script>
+</body>
+</html>

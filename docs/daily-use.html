@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Daily use · data-intel-os</title>
+<meta name="description" content="Claude Code plugins for machine learning and intelligent solutions.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Roboto+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="assets/tokens.css">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body class="md-body-medium">
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar"><a class="brand md-title-large" href="index.html"><span class="logo" aria-hidden="true">d</span>data-intel-os</a>
+<nav aria-label="Documentation"><a href="index.html">Overview</a><a href="how-it-works.html">How it works</a><a href="getting-started.html">Getting started</a><a href="daily-use.html" aria-current="page">Daily use</a><a href="workflows.html">Workflows</a><a href="plugins.html">Plugins</a><a href="connectors.html">Connectors</a><a href="governance.html">Governance</a></nav>
+<button type="button" class="btn outlined" id="theme">Toggle theme</button></header>
+<main id="main" tabindex="-1">
+<h1>Daily use</h1>
+<p>Ask in your own words, or run a command. The text after the command describes your task.</p>
+<div class="table" tabindex="0"><table><thead><tr><th scope="col">You want to</th><th scope="col">Command</th></tr></thead><tbody><tr><td>Explain data-intel-os and recommend what to use for a task</td><td><code>/ddi-os-core:ddi-os-guide &lt;task, optional&gt;</code></td></tr><tr><td>Create the claude-docs folder for this project</td><td><code>/ddi-os-core:ddi-os-kickoff &lt;project description&gt;</code></td></tr><tr><td>Record an architecture decision</td><td><code>/ddi-os-discovery:ddi-os-adr &lt;decision&gt;</code></td></tr><tr><td>Write or update a PRD</td><td><code>/ddi-os-discovery:ddi-os-prd &lt;idea or feature&gt;</code></td></tr><tr><td>Define or change a data contract</td><td><code>/ddi-os-data:ddi-os-data-contract &lt;dataset&gt;</code></td></tr><tr><td>Check the quality of a dataset</td><td><code>/ddi-os-data:ddi-os-data-quality &lt;dataset&gt;</code></td></tr><tr><td>Choose between rules, ML, deep learning, LLM, agent or RPA</td><td><code>/ddi-os-modeling:ddi-os-approach &lt;problem&gt;</code></td></tr><tr><td>Plan or compare training experiments</td><td><code>/ddi-os-modeling:ddi-os-experiment &lt;model&gt;</code></td></tr><tr><td>Specify the tools of an agent</td><td><code>/ddi-os-genai:ddi-os-agent &lt;agent&gt;</code></td></tr><tr><td>Design retrieval augmented generation</td><td><code>/ddi-os-genai:ddi-os-rag &lt;use case&gt;</code></td></tr><tr><td>Define or run an evaluation</td><td><code>/ddi-os-quality:ddi-os-eval &lt;system or model&gt;</code></td></tr><tr><td>Run attack tests in a test environment</td><td><code>/ddi-os-quality:ddi-os-red-team &lt;system or model&gt;</code></td></tr><tr><td>Define or change an API contract</td><td><code>/ddi-os-serving:ddi-os-api &lt;module&gt;</code></td></tr><tr><td>Create a project from a boilerplate</td><td><code>/ddi-os-serving:ddi-os-scaffold &lt;type and name&gt;</code></td></tr><tr><td>Write a runbook or guide an incident</td><td><code>/ddi-os-operations:ddi-os-runbook &lt;alert or incident&gt;</code></td></tr><tr><td>Threat model a system</td><td><code>/ddi-os-operations:ddi-os-threat-model &lt;system&gt;</code></td></tr></tbody></table></div>
+<h2>Examples</h2>
+<div class="code"><pre tabindex="0"><code>/ddi-os-discovery:ddi-os-prd predict which orders will be late
+/ddi-os-modeling:ddi-os-approach route support tickets to the right team
+/ddi-os-quality:ddi-os-eval the ticket classifier</code></pre><button type="button" class="btn tonal copy">Copy</button></div>
+<h2>Good habits</h2>
+<ul><li>Confirm <code>claude-docs/</code> again when the scope changes.</li><li>Ask for what is still <code>TBD</code> before you approve a document.</li><li>Read a command before you allow it to run.</li></ul>
+<nav class="pager" aria-label="Pages"><a class="btn outlined" href="getting-started.html">Previous: Getting started</a><a class="btn outlined" href="workflows.html">Next: Workflows</a></nav>
+</main>
+<footer><a href="https://github.com/diegomarcello/data-intel-os">data-intel-os on GitHub</a></footer>
+<script src="assets/site.js"></script>
+</body>
+</html>

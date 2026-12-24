@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Workflows · data-intel-os</title>
+<meta name="description" content="Claude Code plugins for machine learning and intelligent solutions.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Roboto+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="assets/tokens.css">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body class="md-body-medium">
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar"><a class="brand md-title-large" href="index.html"><span class="logo" aria-hidden="true">d</span>data-intel-os</a>
+<nav aria-label="Documentation"><a href="index.html">Overview</a><a href="how-it-works.html">How it works</a><a href="getting-started.html">Getting started</a><a href="daily-use.html">Daily use</a><a href="workflows.html" aria-current="page">Workflows</a><a href="plugins.html">Plugins</a><a href="connectors.html">Connectors</a><a href="governance.html">Governance</a></nav>
+<button type="button" class="btn outlined" id="theme">Toggle theme</button></header>
+<main id="main" tabindex="-1">
+<h1>Workflows</h1>
+<p>The order of skills for common work. Each step has a gate that a person decides.</p>
+<h2>Agent that acts</h2>
+<div class="table" tabindex="0"><table><thead><tr><th scope="col">Step</th><th scope="col">Stage</th><th scope="col">Skill</th><th scope="col">Gate</th></tr></thead><tbody><tr><td>1</td><td>List tools</td><td><code>ddi-os-genai:tool-registry</code></td><td>Tool owners agree</td></tr><tr><td>2</td><td>Set approvals</td><td><code>ddi-os-genai:hitl-matrix</code></td><td>Responsible area confirms</td></tr><tr><td>3</td><td>Set limits</td><td><code>ddi-os-genai:agent-limits</code></td><td>Limits enforced in code</td></tr><tr><td>4</td><td>Threat model</td><td><code>ddi-os-operations:threat-model</code></td><td>Risks accepted by name</td></tr><tr><td>5</td><td>Attack test</td><td><code>ddi-os-quality:red-team</code></td><td>No open critical or high finding</td></tr><tr><td>6</td><td>Document</td><td><code>ddi-os-quality:system-card</code></td><td>Production approval signed</td></tr></tbody></table></div>
+<h2>LLM or RAG feature</h2>
+<div class="table" tabindex="0"><table><thead><tr><th scope="col">Step</th><th scope="col">Stage</th><th scope="col">Skill</th><th scope="col">Gate</th></tr></thead><tbody><tr><td>1</td><td>Design retrieval</td><td><code>ddi-os-genai:rag-spec</code></td><td>Content approver accepts sources</td></tr><tr><td>2</td><td>Write prompts</td><td><code>ddi-os-genai:prompt-design</code></td><td>Test cases pass</td></tr><tr><td>3</td><td>Add guardrails</td><td><code>ddi-os-genai:guardrails</code></td><td>Owner approves limits</td></tr><tr><td>4</td><td>Evaluate</td><td><code>ddi-os-quality:eval-spec</code></td><td>Release limits met</td></tr><tr><td>5</td><td>Attack test</td><td><code>ddi-os-quality:red-team</code></td><td>No open critical or high finding</td></tr><tr><td>6</td><td>Plan fallback</td><td><code>ddi-os-operations:fallback</code></td><td>Kill switch tested</td></tr></tbody></table></div>
+<h2>New project</h2>
+<div class="table" tabindex="0"><table><thead><tr><th scope="col">Step</th><th scope="col">Stage</th><th scope="col">Skill</th><th scope="col">Gate</th></tr></thead><tbody><tr><td>1</td><td>Describe the project</td><td><code>ddi-os-core:project-kickoff</code></td><td>You confirm PROJECT.md</td></tr><tr><td>2</td><td>Define the problem</td><td><code>ddi-os-discovery:prd</code></td><td>Product owner approves the PRD</td></tr><tr><td>3</td><td>Choose the approach</td><td><code>ddi-os-modeling:approach-selection</code></td><td>Team accepts the ADR</td></tr><tr><td>4</td><td>Create the repository</td><td><code>ddi-os-serving:scaffold-project</code></td><td>You approve the boilerplate</td></tr></tbody></table></div>
+<h2>Predictive model</h2>
+<div class="table" tabindex="0"><table><thead><tr><th scope="col">Step</th><th scope="col">Stage</th><th scope="col">Skill</th><th scope="col">Gate</th></tr></thead><tbody><tr><td>1</td><td>Contract the data</td><td><code>ddi-os-data:data-contract</code></td><td>Data owner approves</td></tr><tr><td>2</td><td>Check quality</td><td><code>ddi-os-data:data-quality</code></td><td>Findings resolved or accepted</td></tr><tr><td>3</td><td>Train and compare</td><td><code>ddi-os-modeling:experiment-design</code></td><td>A person picks the champion</td></tr><tr><td>4</td><td>Evaluate</td><td><code>ddi-os-quality:eval-spec</code></td><td>Release limits met</td></tr><tr><td>5</td><td>Document</td><td><code>ddi-os-quality:model-card</code></td><td>Model owner signs</td></tr><tr><td>6</td><td>Serve</td><td><code>ddi-os-serving:inference-service</code></td><td>Release approved</td></tr><tr><td>7</td><td>Monitor</td><td><code>ddi-os-operations:drift-monitoring</code></td><td>Alerts have an owner</td></tr></tbody></table></div>
+<h2>Production incident</h2>
+<div class="table" tabindex="0"><table><thead><tr><th scope="col">Step</th><th scope="col">Stage</th><th scope="col">Skill</th><th scope="col">Gate</th></tr></thead><tbody><tr><td>1</td><td>Diagnose</td><td><code>ddi-os-operations:runbook</code></td><td>A person runs each change</td></tr><tr><td>2</td><td>Fall back</td><td><code>ddi-os-operations:fallback</code></td><td>Authorized person turns the switch</td></tr><tr><td>3</td><td>Check drift</td><td><code>ddi-os-operations:drift-monitoring</code></td><td>Cause confirmed</td></tr><tr><td>4</td><td>Record the decision</td><td><code>ddi-os-discovery:adr</code></td><td>Team accepts</td></tr></tbody></table></div>
+<h2>Solution without ML</h2>
+<div class="table" tabindex="0"><table><thead><tr><th scope="col">Step</th><th scope="col">Stage</th><th scope="col">Skill</th><th scope="col">Gate</th></tr></thead><tbody><tr><td>1</td><td>Define the problem</td><td><code>ddi-os-discovery:prd</code></td><td>PRD approved</td></tr><tr><td>2</td><td>Write the rules</td><td><code>ddi-os-modeling:rules-engine</code></td><td>Each rule has an owner</td></tr><tr><td>3</td><td>Evaluate</td><td><code>ddi-os-quality:eval-spec</code></td><td>Expert cases match</td></tr><tr><td>4</td><td>Serve</td><td><code>ddi-os-serving:api-contract</code></td><td>Contract approved</td></tr></tbody></table></div>
+<nav class="pager" aria-label="Pages"><a class="btn outlined" href="daily-use.html">Previous: Daily use</a><a class="btn outlined" href="plugins.html">Next: Plugins</a></nav>
+</main>
+<footer><a href="https://github.com/diegomarcello/data-intel-os">data-intel-os on GitHub</a></footer>
+<script src="assets/site.js"></script>
+</body>
+</html>

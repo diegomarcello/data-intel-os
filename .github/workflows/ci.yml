@@ -1,0 +1,47 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  CLAUDE_CODE_VERSION: "2.1.358"
+  RUFF_VERSION: "0.15.0"
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      DISABLE_AUTOUPDATER: "1"
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v7
+        with:
+          node-version: "24"
+      - name: Lint
+        run: |
+          pip install "ruff==$RUFF_VERSION"
+          ruff check --isolated --select E9,F .
+      - name: No private data or keys in git
+        run: |
+          if git ls-files | grep -E '(^|/)\.env($|\.)|\.(pem|key|db|sqlite3?)$'; then exit 1; fi
+      - name: Tests
+        run: python -m unittest discover -s tests -v
+      - name: Validate and install plugins
+        run: |
+          npm install -g "@anthropic-ai/claude-code@$CLAUDE_CODE_VERSION"
+          folders=$(python -c "import json; print(*[p['source'] for p in json.load(open('.claude-plugin/marketplace.json'))['plugins']])")
+          for folder in . $folders; do claude plugin validate "$folder"; done
+          claude plugin marketplace add "$GITHUB_WORKSPACE"
+          for name in $(python -c "import json; print(*[p['name'] for p in json.load(open('.claude-plugin/marketplace.json'))['plugins']])"); do
+            claude plugin install "$name@data-intel-os"
+          done

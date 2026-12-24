@@ -1,0 +1,14 @@
+{
+  "name": "ddi-os-genai",
+  "description": "LLM, RAG, agents, tools and guardrails.",
+  "version": "0.1.0-beta.2",
+  "author": {
+    "name": "diegomarcello",
+    "url": "https://github.com/diegomarcello"
+  },
+  "dependencies": [
+    "ddi-os-core"
+  ],
+  "homepage": "https://github.com/diegomarcello/data-intel-os/tree/main/genai",
+  "repository": "https://github.com/diegomarcello/data-intel-os"
+}

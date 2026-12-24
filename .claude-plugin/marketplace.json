@@ -8,63 +8,63 @@
   "plugins": [
     {
       "name": "ddi-os-core",
-      "source": "./plugins/ddi-os-core",
+      "source": "./core",
       "description": "Project kickoff, project documents and routing. Install first."
     },
     {
-      "name": "ddi-os-data",
-      "source": "./plugins/ddi-os-data",
-      "description": "Data contracts, pipelines, data quality and privacy."
-    },
-    {
       "name": "ddi-os-discovery",
-      "source": "./plugins/ddi-os-discovery",
+      "source": "./discovery",
       "description": "Problem framing, requirements, user flows and architecture decisions."
     },
     {
-      "name": "ddi-os-genai",
-      "source": "./plugins/ddi-os-genai",
-      "description": "LLM, RAG, agents, tools and guardrails."
-    },
-    {
-      "name": "ddi-os-langfuse",
-      "source": "./plugins/ddi-os-langfuse",
-      "description": "Connector: Langfuse traces, prompts and scores."
-    },
-    {
-      "name": "ddi-os-mlflow",
-      "source": "./plugins/ddi-os-mlflow",
-      "description": "Connector: MLflow experiments, runs and models."
+      "name": "ddi-os-data",
+      "source": "./data",
+      "description": "Data contracts, pipelines, data quality and privacy."
     },
     {
       "name": "ddi-os-modeling",
-      "source": "./plugins/ddi-os-modeling",
+      "source": "./modeling",
       "description": "Rules, machine learning and deep learning experiments."
     },
     {
-      "name": "ddi-os-operations",
-      "source": "./plugins/ddi-os-operations",
-      "description": "SLOs, runbooks, drift, fallback and threat models."
-    },
-    {
-      "name": "ddi-os-postgres",
-      "source": "./plugins/ddi-os-postgres",
-      "description": "Connector: Read-only PostgreSQL access."
-    },
-    {
-      "name": "ddi-os-qdrant",
-      "source": "./plugins/ddi-os-qdrant",
-      "description": "Connector: Read-only Qdrant search."
+      "name": "ddi-os-genai",
+      "source": "./genai",
+      "description": "LLM, RAG, agents, tools and guardrails."
     },
     {
       "name": "ddi-os-quality",
-      "source": "./plugins/ddi-os-quality",
+      "source": "./quality",
       "description": "Evaluations, red team, model cards and system cards."
     },
     {
       "name": "ddi-os-serving",
-      "source": "./plugins/ddi-os-serving",
+      "source": "./serving",
       "description": "APIs, events, inference and delivery."
+    },
+    {
+      "name": "ddi-os-operations",
+      "source": "./operations",
+      "description": "SLOs, runbooks, drift, fallback and threat models."
+    },
+    {
+      "name": "ddi-os-postgres",
+      "source": "./connectors/postgres",
+      "description": "Connector: Read-only PostgreSQL access."
+    },
+    {
+      "name": "ddi-os-mlflow",
+      "source": "./connectors/mlflow",
+      "description": "Connector: MLflow experiments, runs and models."
+    },
+    {
+      "name": "ddi-os-qdrant",
+      "source": "./connectors/qdrant",
+      "description": "Connector: Read-only Qdrant search."
+    },
+    {
+      "name": "ddi-os-langfuse",
+      "source": "./connectors/langfuse",
+      "description": "Connector: Langfuse traces, prompts and scores."
     }
   ]
 }
